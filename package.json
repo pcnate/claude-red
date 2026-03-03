@@ -1,6 +1,6 @@
 {
   "name": "@pcnate/claude-red",
-  "version": "0.0.0-semantically-released",
+  "version": "1.0.0",
   "description": "Sandboxed Claude Code in a can — network-locked Docker container with permission bypass",
   "main": "dist/cli.js",
   "bin": {
