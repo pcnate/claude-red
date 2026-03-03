@@ -1,0 +1,50 @@
+{
+  "name": "@pcnate/claude-red",
+  "version": "0.0.0-semantically-released",
+  "description": "Sandboxed Claude Code in a can — network-locked Docker container with permission bypass",
+  "main": "dist/cli.js",
+  "bin": {
+    "claude-red": "dist/cli.js"
+  },
+  "files": [
+    "dist/",
+    "docker/",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/cli.js"
+  },
+  "keywords": [
+    "claude",
+    "sandbox",
+    "docker",
+    "claude-code"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/pcnate/claude-red.git"
+  },
+  "homepage": "https://github.com/pcnate/claude-red#readme",
+  "bugs": {
+    "url": "https://github.com/pcnate/claude-red/issues"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com",
+    "access": "public"
+  },
+  "dependencies": {
+    "commander": "^12.1.0"
+  },
+  "devDependencies": {
+    "@semantic-release/changelog": "^6.0.3",
+    "@semantic-release/exec": "^6.0.3",
+    "@semantic-release/git": "^10.0.1",
+    "@semantic-release/github": "^11.0.1",
+    "@semantic-release/npm": "^12.0.1",
+    "@types/node": "^20.14.0",
+    "semantic-release": "^24.2.1",
+    "typescript": "^5.5.0"
+  }
+}
